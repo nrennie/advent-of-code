@@ -4,6 +4,8 @@ A repository containing code for Advent of Code challenges. Check out the challe
 
 ## 2025
 
+4/12
+
 Code: [https://github.com/nrennie/advent-of-code/tree/main/2025](https://github.com/nrennie/advent-of-code/tree/main/2025)
 
 ## 2024
