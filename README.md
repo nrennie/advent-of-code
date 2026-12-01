@@ -2,9 +2,15 @@
 
 A repository containing code for Advent of Code challenges. Check out the challenge at [adventofcode.com](https://adventofcode.com/). 
 
+## 2026
+
+0 / 12 (so far)
+
+Code: [https://github.com/nrennie/advent-of-code/tree/main/2026](https://github.com/nrennie/advent-of-code/tree/main/2026)
+
 ## 2025
 
-4/12
+3.5/12
 
 Code: [https://github.com/nrennie/advent-of-code/tree/main/2025](https://github.com/nrennie/advent-of-code/tree/main/2025)
 
