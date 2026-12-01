@@ -2,3 +2,5 @@
 
 A repository containing code for Advent of Code challenges. Check out the challenge at [adventofcode.com](https://adventofcode.com/). 
 
+## Day 1
+Simple sorting and extracting first and last 3 elements.
