@@ -26,7 +26,6 @@ plot_data <- data.frame(
       value == "y" ~ all_cols[6],
       value == "g" ~ all_cols[5],
       value == "b" ~ all_cols[3],
-      value == "i" ~ all_cols[2],
       value == "v" ~ all_cols[1],
     )
   ) |> 
@@ -37,7 +36,6 @@ plot_data <- data.frame(
       value == "y" ~ 2,
       value == "g" ~ 3,
       value == "b" ~ 4,
-      value == "i" ~ 5,
       value == "v" ~ 6,
     )
   )
