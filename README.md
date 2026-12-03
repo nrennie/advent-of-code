@@ -4,7 +4,7 @@ A repository containing code for Advent of Code challenges. Check out the challe
 
 ## 2026
 
-2 / 12 (so far)
+2.5 / 12 (so far)
 
 Code: [https://github.com/nrennie/advent-of-code/tree/main/2026](https://github.com/nrennie/advent-of-code/tree/main/2026)
 
